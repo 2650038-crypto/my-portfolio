@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eysha Ali | Portfolio</title>
+<style>
+  :root { color-scheme: light; --bg:#eef4f1; --card:#fff; --text:#14241e; --head:#062b20; --line:#0f8a5f; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --bg:#07120e; --card:#10221b; --text:#d8ece3; --head:#041c14; --line:#3ddc97; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { background: var(--head); color: #fff; padding: 56px 20px; text-align: center; }
+  h1 { font: 700 2.4rem Consolas, monospace; }
+  nav { margin-top: 18px; }
+  nav a { color: #fff; margin: 0 10px; }
+  main { max-width: 760px; margin: auto; padding: 24px 20px; }
+  section { margin-bottom: 28px; }
+  h2 { font-family: Consolas, monospace; border-bottom: 2px solid var(--line); margin-bottom: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .box { background: var(--card); border-left: 5px solid var(--line); padding: 14px; }
+  footer { text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Eysha Ali</h1>
+    <p>Cyber Security student at Air University</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Coursework</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am studying Cyber Security at Air University. I am learning how to protect computers, networks and data, and I am building my programming and web skills.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I am building</h2>
+      <div class="grid">
+        <div class="box"><h3>C++</h3><p>Loops, functions, arrays and file writing.</p></div>
+        <div class="box"><h3>HTML and CSS</h3><p>Creating simple web pages.</p></div>
+        <div class="box"><h3>Cyber Security</h3><p>Learning the basics of the field.</p></div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Coursework</h2>
+      <div class="grid">
+        <div class="box"><h3>Programming Fundamentals</h3><p>C++ practice with searching and sorting.</p></div>
+        <div class="box"><h3>AICT Lab</h3><p>Web page design with HTML.</p></div>
+        <div class="box"><h3>English and Maths</h3><p>Writing skills and trigonometry.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- Replace with your own details -->
+      <p>Email: your-email@example.com</p>
+      <p>GitHub: your-username</p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Eysha Ali</footer>
+</body>
+</html>
